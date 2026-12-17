@@ -1,0 +1,25 @@
+{
+  "raw_rows": 204267,
+  "deduplicated_rows": 204266,
+  "known_dispositions": 131359,
+  "approved_or_settled": 62977,
+  "all_record_rate": 0.3083087738537006,
+  "known_rate": 0.47942660952047444,
+  "parsed_claim_amounts": 187471,
+  "median_nonnegative_claim": 115.0,
+  "maximum_claim": 3000000000000.0,
+  "ratio_records": 62408,
+  "mean_ratio_percent": 78.27940632679861,
+  "median_ratio_percent": 100.0,
+  "ratios_over_100": 588,
+  "dates_excluded": 278,
+  "matched_airport_codes": 226,
+  "matched_claims": 180798,
+  "top_airports": {
+    "LAX": 9596,
+    "JFK": 9232,
+    "EWR": 6866,
+    "ORD": 6843,
+    "MIA": 6432
+  }
+}
